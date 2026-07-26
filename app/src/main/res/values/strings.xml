@@ -4,7 +4,7 @@
     <string name="permission_bluetooth_rationale">Bluetooth permission is required for peer-to-peer messaging without internet.</string>
     <string name="permission_location_rationale">Location permission is required to discover nearby devices via Bluetooth.</string>
     <string name="permission_notification_rationale">Notification permission is required to alert you of new messages.</string>
-    <string name="nickname_hint">nickname</string>
+    <string name="nickname_hint">What others nearby will see</string>
     <string name="message_hint">type a message…</string>
     <string name="channel_password_hint">Password</string>
     <string name="join_channel">Join Channel</string>
@@ -15,7 +15,7 @@
     <string name="people">People</string>
     <string name="channels">Channels</string>
     <string name="online_users">Online Users</string>
-    <string name="no_one_connected">No one connected</string>
+    <string name="no_one_connected">No one nearby</string>
     <string name="emergency_clear_hint">Triple tap to clear all data</string>
     <string name="your_network">Network</string>
     
@@ -369,7 +369,7 @@
   <string name="app_brand">kriptic/</string>
   <string name="channel_count_prefix"> · ⧉ </string>
   <string name="geohash_people_header">PEOPLE</string>
-  <string name="nobody_around">nobody around...</string>
+  <string name="nobody_around">no one nearby...</string>
   <string name="you_suffix"> (you)</string>
   <string name="pan_zoom_instruction">pan and zoom to select a geohash</string>
   <string name="select">select</string>
