@@ -453,4 +453,11 @@
   </plurals>
 
     <string name="bluetooth_recommended">Bluetooth Recommended</string>
+
+    <!-- SOS incoming dialog -->
+  <string name="sos_dialog_title">SOS from %1$s</string>
+  <string name="sos_dialog_location">Location: %1$s, %2$s</string>
+  <string name="sos_dialog_no_location">No location was shared.</string>
+  <string name="sos_dismiss">Dismiss</string>
+  
 </resources>
