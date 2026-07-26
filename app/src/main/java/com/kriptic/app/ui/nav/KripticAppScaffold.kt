@@ -28,6 +28,9 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
+import androidx.compose.ui.res.stringResource
+import com.kriptic.app.R
+
 
 /**
  * Long-press only (no onClick) so a stray tap can never fire an SOS —
@@ -112,18 +115,18 @@ fun KripticAppScaffold(chatViewModel: ChatViewModel) {
     activeSos?.let { sos ->
         AlertDialog(
             onDismissRequest = { activeSos = null },
-            title = { Text("SOS from ${sos.senderNickname}") },
+            title = { Text(stringResource(R.string.sos_dialog_title, sos.senderNickname)) },
             text = {
                 Text(
                     if (sos.lat != null && sos.lon != null) {
-                        "Location: ${sos.lat}, ${sos.lon}"
+                        stringResource(R.string.sos_dialog_location, sos.lat.toString(), sos.lon.toString())
                     } else {
-                        "No location attached."
+                        stringResource(R.string.sos_dialog_no_location)
                     }
                 )
             },
             confirmButton = {
-                TextButton(onClick = { activeSos = null }) { Text("Dismiss") }
+                 TextButton(onClick = { activeSos = null }) { Text(stringResource(R.string.sos_dismiss)) }
             },
         )
     }
